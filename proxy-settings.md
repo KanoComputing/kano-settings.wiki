@@ -1,4 +1,3 @@
-## KanuxOS Proxy settings
 
 This facility allows you to run all network operations inside KanuxOS behind a network proxy.
 Supported proxy types currently are http and socks based proxies.
