@@ -24,7 +24,7 @@ Configuration of the mouse speed: low (1), normal (default), high (10). The comm
 
 ## Audio
 
-Audio output can be set to Analog or HDM using the following line `amixer -c 0 cset numid=3 N` in `/boot/config.txt` where N is 1 for analog and 2 for hdmi.  
+Audio output can be set to Analog or HDMI using the following line `amixer -c 0 cset numid=3 N` in `/boot/config.txt` where N is 1 for analog and 2 for hdmi.  
 
 Please note that this change requires a reboot of the system to take effect.  
 
