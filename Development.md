@@ -5,26 +5,35 @@
 3. Now you will be able to run and develop *kano-settings* on Kano DevBox! 
 4. Open a terminal and type `sudo kano-settings`
 
-## Project details
 
-### Keyboard
+## Keyboard
 
 This setting configures the keyboard given a layout and variant. 
 
 #### Files
-[set_keyboard.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_keyboard.py): UI class
-[keyboard_config.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_keyboard.py): The keyboard settings are stored in `/etc/default/keyboard`.
-[keyboard_layouts.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/keyboard/keyboard_layouts.py): List of layouts and variants per continent
+[set_keyboard.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_keyboard.py): UI class  
+[keyboard_config.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_keyboard.py): The keyboard settings are stored in `/etc/default/keyboard`.  
+[keyboard_layouts.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/keyboard/keyboard_layouts.py): List of layouts and variants per continent  
 
-### Mouse
+## Mouse
 
-### Audio
+Configuration of the mouse speed: low (1), normal (default), high (10). The command to apply this change is `xset m [value]`  
 
-### Display
+#### Files
+[set_mouse.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_mouse.py): UI class  
 
-### Email
+## Audio
 
-### Wifi
+Audio output can be set to Analog or HDM using 
+
+#### Files
+[set_audio.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_audio.py): UI class  
+
+## Display
+
+## Email
+
+## Wifi
 
 #### kano-connect
 
@@ -57,8 +66,8 @@ Exit codes:
  - 2 no wifi dongle connected  
  - 3 a connection attempt is already in progress  
 
-### Overclocking
+## Overclocking
 
-### Account
+## Account
 
-### Wallpaper
+## Wallpaper
