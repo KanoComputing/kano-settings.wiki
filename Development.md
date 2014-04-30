@@ -50,7 +50,7 @@ Check the [WiFi wiki page](https://github.com/KanoComputing/kano-settings/wiki/W
 ## Overclocking
 
 Adjust the level of overclocking from this screen. The different modes are:  
-    # Mode arm_freq core_freq sdram_freq over_voltage
+    # Mode arm_freq core_freq sdram_freq over_voltage  
     # "None" "700MHz ARM, 250MHz core, 400MHz SDRAM, 0 overvolt"   
     # "Modest" "800MHz ARM, 300MHz core, 400MHz SDRAM, 0 overvolt"  
     # "Medium" "900MHz ARM, 333MHz core, 450MHz SDRAM, 2 overvolt"  
