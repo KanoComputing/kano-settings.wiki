@@ -89,3 +89,7 @@ In order to change the wallpaper, the local .kdeskrc file in the home directory 
 #### Files
 
 [set_wallpaper.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_wallpaper.py): UI class  
+
+## Widgets
+
+kano-settings comes with 2 plugins for lxpanel. For full information visit the [widgets wiki page](https://github.com/KanoComputing/kano-settings/wiki/Widgets)  
