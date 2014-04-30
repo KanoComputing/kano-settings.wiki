@@ -24,24 +24,28 @@ Configuration of the mouse speed: low (1), normal (default), high (10). The comm
 
 ## Audio
 
-Audio output can be set to Analog or HDM using 
+Audio output can be set to Analog or HDM using the following line `amixer -c 0 cset numid=3 N` in `/boot/config.txt` where N is 1 for analog and 2 for hdmi.  
+
+Please note that this change requires a reboot of the system to take effect.  
 
 #### Files
 [set_audio.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_audio.py): UI class  
 
 ## Display
 
+The resolution of the display can be configured from this setting. The command `/opt/vc/bin/tvservice -m` lists all available modes. The current configuration is stored in `/boot/config.txt`.  
+
+#### Files
+[set_display.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_display.py): UI class  
+[screen_config.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/screen/screen_config.py): gets the list of supported modes and applies a selected one  
+
 ## Email
+
+[This setting will be deprecated soon]
 
 ## Wifi
 
-#### kano-connect
-
-
-
-#### kano-wifi
-
-Check the [WiFi wiki page](https://github.com/KanoComputing/kano-settings/wiki/WiFi)  
+Check the [WiFi wiki page](https://github.com/KanoComputing/kano-settings/wiki/WiFi) for full information.  
 
 ## Overclocking
 
