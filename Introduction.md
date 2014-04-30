@@ -18,18 +18,36 @@ Follow the [development instructions](https://github.com/KanoComputing/kano-sett
 
 ### Keyboard
 
+This setting configures the keyboard given a country and a variant.  
+
 ### Mouse
+
+Configuration of the mouse speed: low, normal and high.  
 
 ### Audio
 
+Audio output can be set to Analog (speaker or headphones) or HDMI (tv).  
+
 ### Display
+
+The resolution of the display can be configured from this setting. The list of modes offered depend directly on the screen/monitor used.
 
 ### Email
 
+[This setting will be deprecated soon]
+
 ### Wifi
+
+Tool to configure your internet connection: ethernet, wifi or smartphone USB tethering.
 
 ### Overclocking
 
+Get the most of your RaspberryPi. Choose from None, Modest, Medium or High.
+
 ### Account
 
+Change your password, remove your account or add a new one.  
+
 ### Wallpaper
+
+Select a wallpaper for your desktop.  
