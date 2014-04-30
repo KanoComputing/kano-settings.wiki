@@ -70,11 +70,15 @@ In order to apply this settings the following lines need to be modified in `/boo
 
 This window lets the user modify the password or delete its own account. Also create a new account (this will be available on next boot).  
 
+Account creation and deletion is controlled by `kano-init`.  
+
+For changing the password we use the bash command: `sudo chpasswd`.  
+
 #### Files
 
-[accounts.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/account.py):
-[home.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/home.py):
-[password.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/password.py):
+[accounts.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/account.py): Add and delete accounts controller  
+[home.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/home.py): connection between account.py and password.py   
+[password.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/password.py): UI for changing the password    
 
 ## Wallpaper
 
