@@ -68,4 +68,14 @@ In order to apply this settings the following lines need to be modified in `/boo
 
 ## Account
 
+This window lets the user modify the password or delete its own account. Also create a new account (this will be available on next boot).  
+
+#### Files
+
+[accounts.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/account.py):
+[home.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/home.py):
+[password.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_account/password.py):
+
 ## Wallpaper
+
+#### Files
