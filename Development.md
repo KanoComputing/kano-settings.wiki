@@ -82,4 +82,10 @@ For changing the password we use the bash command: `sudo chpasswd`.
 
 ## Wallpaper
 
+This window offers different wallpapers to choose from. The wallpapers are located in `/usr/share/kano-desktop/wallpapers/` and should have the following naming convention: "-16-9.png", "-4-3.png" and "-1024.png". The 3 different formats needs to be included.
+
+In order to change the wallpaper, the local .kdeskrc file in the home directory needs to be modified.
+
 #### Files
+
+[set_wallpaper.py](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/set_wallpaper.py): UI class  
