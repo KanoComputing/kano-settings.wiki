@@ -4,7 +4,7 @@
 * Visit the forum: http://talk.kano.me/
 
 ### ToDo: improvements and new features that can be added
-* Create a new setting! (Time & Date, Pi Camera, Bluethooth?)
+* Create a new setting! (Time & Date, Pi Camera, Bluetooth?)
 * Add more layouts and variants to the [keyboard setting](https://github.com/KanoComputing/kano-settings/blob/master/kano_settings/keyboard/keyboard_layouts.py)  
 * Improve kano-wifi, making it more robust  
 
