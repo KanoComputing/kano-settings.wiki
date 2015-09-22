@@ -21,7 +21,7 @@ This setting re-directs all the traffic through [OpenDNS](https://www.opendns.co
 ***
 
 ## Level: High
-#### Set incognito mode for Chromium
+#### Sets incognito mode for Chromium
 We set Chromium to incognito mode using [policy keys](www.chromium.org/administrators/policy-list-3) in [this line](https://github.com/KanoComputing/kano-settings/blob/parental_fix/kano_settings/system/advanced.py#L470).
 
 #### Blocks search engines
