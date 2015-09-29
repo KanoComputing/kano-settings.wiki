@@ -5,6 +5,11 @@
 #### Blocks blacklisted websites
 The complete list of websites can be found [here](https://github.com/KanoComputing/kano-settings/blob/master/media/kano-settings/Parental/parental-hosts-blacklist.gz).  
 The list is compiled from [this site](http://www.hostsfile.org/), and it can be generated with [this script](https://github.com/KanoComputing/kano-settings/blob/master/media/kano-settings/Parental/update-blacklist.sh).
+
+It is possible to create a whitelist of websites that the user can have access to.
+
+Please note that the Blacklist and Whitelist is only applicable in this level.
+ 
 #### Activates Google SafeSearch
 We use a .db file with the correct configuration (cookies) to turn on SafeSearch in Google in the browser. The file can be found in this path: `/usr/share/kano-video/cookies/browser_safe/cookies.db`  
 It is stored in [kano-video repo](https://github.com/KanoComputing/kano-video/tree/master/cookies/browser_safe).
