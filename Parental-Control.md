@@ -36,3 +36,5 @@ A whole list of the top-20 most popular search engines gets completely blocked. 
 ## Level: Ultimate
 #### Only Kano World activities
 The only internet traffic enable is the one to our servers: login, Kano World, sharing, syncing your profile will work. The rest will be redirected to localhost, which means that you won't be able to access external websites or services. This is done in [this line](https://github.com/KanoComputing/kano-settings/blob/parental_fix/kano_settings/system/advanced.py#L340).
+
+Read [this wiki page](https://github.com/KanoComputing/kano-settings/wiki/Ultimate-parental-control,-an-introduction-to-sentry) for a complete description of this level.
